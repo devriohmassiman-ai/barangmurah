@@ -1,0 +1,22 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Voucher Game</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link href="style.css" rel="stylesheet"></head><body><div class="app">
+<div class="hdr"><div class="t"><a href="index.html"><i class="bi bi-arrow-left"></i></a><span>Voucher Game</span><a href="riwayat.html"><i class="bi bi-clock-history"></i></a></div><p>Top up cepat, cukup masukkan ID akun game.</p></div>
+<div class="cx pull"><h6>Pilih Game</h6><div class="grid3" id="gm" style="grid-template-columns:repeat(2,1fr)"></div></div>
+<div class="cx"><div class="lb">User ID</div><div class="in"><input id="uid" type="tel" inputmode="numeric" maxlength="14" placeholder="Masukkan User ID" style="padding-right:16px"></div>
+<div id="zw" class="mt-3"><div class="lb">Zone ID</div><div class="in"><input id="zid" type="tel" inputmode="numeric" maxlength="5" placeholder="Contoh: 1234" style="padding-right:16px"></div></div></div>
+<div class="cx"><h6 id="pt">Pilih Nominal</h6><div class="grid3" id="nom" style="grid-template-columns:repeat(2,1fr)"></div></div>
+<div class="bar"><div><small>Total Bayar</small><b id="tot">Rp 0</b></div><a href="konfirmasi.html" class="btn-p off" id="go">Lanjutkan</a></div>
+<script src="app.js"></script>
+<script>const G={ml:['Mobile Legends','controller','Diamond',[[86,22000],[172,44000],[257,66000],[344,88000],[514,130000],[706,176000]],1],
+ff:['Free Fire','crosshair','Diamond',[[70,10000],[140,20000],[355,50000],[720,100000],[1450,200000],[2180,300000]],0],
+pubg:['PUBG Mobile','joystick','UC',[[60,15000],[325,75000],[660,150000],[1800,375000],[3850,750000],[8100,1500000]],0],
+gi:['Genshin Impact','dice-5','Genesis Crystal',[[60,16000],[300,79000],[980,249000],[1980,499000],[3280,799000],[6480,1599000]],0]};
+const q=new URLSearchParams(location.search);let cur=G[q.get('g')]?q.get('g'):'ml';
+const gm=document.getElementById('gm'),nom=document.getElementById('nom'),go=document.getElementById('go');
+gm.innerHTML=Object.keys(G).map(k=>`<label class="nom"><input type="radio" name="g" value="${k}"><span><i class="bi bi-${G[k][1]}"></i>${G[k][0]}</span></label>`).join('');
+function draw(){const g=G[cur];gm.querySelector(`[value=${cur}]`).checked=true;pt.textContent='Pilih '+g[2];zw.style.display=g[4]?'':'none';
+ nom.innerHTML=g[3].map(p=>`<label class="nom"><input type="radio" name="n" value="${p[1]}" data-q="${p[0]}"><span>${p[0].toLocaleString('id-ID')} ${g[2].split(' ')[0]}<small>${rp(p[1]+FEE)}</small></span></label>`).join('');up()}
+function up(){uid.value=uid.value.replace(/\D/g,'');zid.value=zid.value.replace(/\D/g,'');const g=G[cur],s=document.querySelector('[name=n]:checked'),n=s?+s.value:0,
+ ok=/^\d{5,14}$/.test(uid.value)&&(!g[4]||/^\d{3,5}$/.test(zid.value))&&n;tot.textContent=n?rp(n+FEE):'Rp 0';go.classList.toggle('off',!ok);
+ if(ok)setOrder({id:'INV'+Date.now().toString().slice(-8),title:g[0],rows:[['Game',g[0]],['User ID',uid.value+(g[4]?' ('+zid.value+')':'')],['Item',(+s.dataset.q).toLocaleString('id-ID')+' '+g[2]]],price:n,fee:FEE,back:'game.html?g='+cur,ok:'Top Up Berhasil!',okSub:'Item sudah masuk ke akun game kamu.'})}
+gm.addEventListener('change',e=>{cur=e.target.value;draw()});nom.addEventListener('change',up);uid.addEventListener('input',up);zid.addEventListener('input',up);draw();</script>
+</div></body></html>

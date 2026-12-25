@@ -1,0 +1,16 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Isi Pulsa</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link href="style.css" rel="stylesheet"></head><body><div class="app">
+<div class="hdr"><div class="t"><a href="index.html"><i class="bi bi-arrow-left"></i></a><span>Isi Pulsa</span><a href="riwayat.html"><i class="bi bi-clock-history"></i></a></div><p>Instan, aman, bayar pakai QRIS.</p></div>
+<div class="cx pull"><div class="lb">Nomor HP</div><div class="in"><input id="hp" type="tel" inputmode="numeric" maxlength="13" placeholder="08xx xxxx xxxx" autocomplete="tel"><b id="op"></b></div></div>
+<div class="cx"><h6>Pilih Nominal</h6><div class="grid3" id="nom"></div></div>
+<div class="cx info"><i class="bi bi-qr-code-scan"></i>Pembayaran via QRIS, bisa dari semua e-wallet &amp; m-banking.</div>
+<div class="bar"><div><small>Total Bayar</small><b id="tot">Rp 0</b></div><a href="konfirmasi.html" class="btn-p off" id="go">Lanjutkan</a></div>
+<script src="app.js"></script>
+<script>
+const NOM=[5000,10000,20000,25000,50000,100000],box=document.getElementById('nom'),hp=document.getElementById('hp'),go=document.getElementById('go');
+box.innerHTML=NOM.map(n=>`<label class="nom"><input type="radio" name="n" value="${n}"><span>${(n/1000)}rb<small>${rp(n+FEE)}</small></span></label>`).join('');
+function up(){hp.value=hp.value.replace(/\D/g,'');const op=opOf(hp.value),n=+(document.querySelector('[name=n]:checked')||{}).value||0,ok=/^08\d{8,11}$/.test(hp.value)&&n;
+ document.getElementById('op').textContent=op;document.getElementById('tot').textContent=n?rp(n+FEE):'Rp 0';go.classList.toggle('off',!ok);
+ if(ok)setOrder({id:'INV'+Date.now().toString().slice(-8),title:'Pulsa '+n/1000+'rb',rows:[['Nomor HP',hp.value],['Operator',op||'Operator'],['Nominal Pulsa',rp(n)]],price:n,fee:FEE,back:'pulsa.html',ok:'Pulsa Berhasil Dikirim!',okSub:'Terima kasih, pulsa sudah masuk ke nomor tujuan.'})}
+hp.addEventListener('input',up);box.addEventListener('change',up);
+</script>
+</div></body></html>

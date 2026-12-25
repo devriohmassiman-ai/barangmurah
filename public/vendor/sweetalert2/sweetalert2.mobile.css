@@ -1,0 +1,142 @@
+/* ===== SweetAlert2 - Dark Glass Minimalis ===== */
+
+/* Latar belakang di belakang popup */
+.swal2-container.swal2-backdrop-show,
+.swal2-container {
+  background: rgba(0, 0, 0, .45) !important;
+  /*-webkit-backdrop-filter: blur(6px);*/
+  /*backdrop-filter: blur(6px);*/
+}
+
+/* Popup */
+.swal2-popup {
+  width: 88% !important;
+  max-width: 320px;
+  padding: 1.75rem 1.25rem 1.25rem;
+  border-radius: 24px;
+  color: #f2f2f7;
+  background: rgba(28, 28, 30, .72) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, .08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
+  opacity: 0.9;
+}
+
+/* Judul & teks */
+.swal2-title {
+  padding: 0;
+  margin: .25rem 0 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: .2px;
+  color: #fff;
+}
+.swal2-html-container {
+  margin: .6rem 0 0;
+  padding: 0;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, .65);
+}
+
+/* Icon: lebih kecil, latar transparan agar menyatu */
+.swal2-icon {
+  width: 4rem;
+  height: 4rem;
+  margin: .25rem auto .5rem;
+  border-width: 2px;
+}
+.swal2-icon .swal2-icon-content { font-size: 2.4rem; }
+.swal2-icon.swal2-success [class^='swal2-success-circular-line'],
+.swal2-icon.swal2-success .swal2-success-fix {
+  background: transparent !important;
+}
+.swal2-icon.swal2-success .swal2-success-ring {
+  border-color: rgba(76, 217, 100, .3);
+}
+
+/* Tombol */
+.swal2-actions {
+  width: 100%;
+  margin: 1.4rem 0 0;
+  gap: .5rem;
+  flex-wrap: nowrap;
+}
+.swal2-actions button {
+  flex: 1;
+  min-height: 46px;
+  margin: 0 !important;
+  /*border: 0;*/
+  border-radius: 14px;
+  font-size: .95rem;
+  font-weight: 500;
+  box-shadow: none !important;
+  transition: background .2s, transform .1s;
+}
+.swal2-actions button:active { transform: scale(.97); }
+
+.swal2-confirm {
+  /*background: rgba(10, 132, 255, .9) !important;   /* biru aksen */*/
+  color: #fff !important;
+}
+.swal2-deny {
+  background: rgba(255, 69, 58, .9) !important;
+  color: #fff !important;
+}
+.swal2-cancel {
+  background: rgba(255, 255, 255, .1) !important;
+  color: rgba(255, 255, 255, .85) !important;
+}
+
+/* Input */
+.swal2-input,
+.swal2-textarea,
+.swal2-select {
+  width: 100%;
+  margin: 1rem 0 0;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.swal2-input:focus,
+.swal2-textarea:focus {
+  border-color: rgba(10, 132, 255, .8);
+  box-shadow: none;
+}
+.swal2-input::placeholder,
+.swal2-textarea::placeholder { color: rgba(255, 255, 255, .35); }
+
+/* Toast */
+.swal2-popup.swal2-toast {
+  width: auto !important;
+  max-width: 92vw;
+  padding: .7rem 1rem;
+  border-radius: 16px;
+  background: rgba(28, 28, 30, .8) !important;
+}
+.swal2-toast .swal2-title {
+  margin: 0 .5rem;
+  font-size: .9rem;
+  font-weight: 500;
+}
+.swal2-timer-progress-bar { background: rgba(255, 255, 255, .35); }
+
+/* Aman untuk notch / gesture bar */
+.swal2-container.swal2-bottom,
+.swal2-container.swal2-bottom-end,
+.swal2-container.swal2-bottom-start {
+  padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+}
+
+.swal2-loader{
+  display: none !important;
+}
+
+.swal2-actions button{
+  min-height: 30px;
+  min-width: 80px;
+}

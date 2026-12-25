@@ -1,0 +1,16 @@
+DEBUG - 2026-12-19 14:52:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-19 14:52:22 --> 
+============================================================
+ERROR : Undefined variable $provider
+FILE  : D:\laragon\www\kasimurah\app\Controllers\Product.php
+LINE  : 26
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 26)
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->category('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================

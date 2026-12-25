@@ -1,0 +1,317 @@
+DEBUG - 2026-12-12 12:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:22:25 --> 
+============================================================
+ERROR : Undefined property: App\Services\ProductService::$providerMdl
+FILE  : D:\laragon\www\kasimurah\app\Services\ProductService.php
+LINE  : 29
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Services\ProductService.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'D:\\laragon\\www\\...', 29)
+#1 D:\laragon\www\kasimurah\app\Controllers\Product.php(18): App\Services\ProductService->providerList('01a2650b-cf45-7...')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#4 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#6 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#7 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#8 {main}
+============================================================
+DEBUG - 2026-12-12 12:23:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:23:31 --> 
+============================================================
+ERROR : MessageShowToUser[]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(19): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:24:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:24:35 --> 
+============================================================
+ERROR : MessageShowToUser[{"id":"fba538b1-f626-11f1-84e4-84d6a6bab351","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Telkomsel","image":null}]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(19): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:26:53 --> 
+============================================================
+ERROR : MessageShowToUser[{"id":"01a26a37-90d3-7e18-b0d8-199c6fdc6645","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Indosat","image":null},{"id":"fba538b1-f626-11f1-84e4-84d6a6bab351","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Telkomsel","image":null}]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(19): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:27:40 --> 
+============================================================
+ERROR : MessageShowToUser[{"id":"01a26a37-90d3-7e18-b0d8-199c6fdc6645","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Indosat","image":null},{"id":"fba538b1-f626-11f1-84e4-84d6a6bab351","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Telkomsel","image":null}]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(19): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:28:11 --> 
+============================================================
+ERROR : MessageShowToUser[{"id":"01a26a37-90d3-7e18-b0d8-199c6fdc6645","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Indosat","image":null},{"id":"fba538b1-f626-11f1-84e4-84d6a6bab351","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Telkomsel","image":null}]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(19): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:30:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:30:59 --> 
+============================================================
+ERROR : MessageShowToUser[{"id":"01a26a3a-30c3-7828-bd39-5f01a98a9398","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Axis","image":null},{"id":"01a26a37-90d3-7e18-b0d8-199c6fdc6645","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Indosat","image":null},{"id":"01a26a3b-7f0d-75ae-89b7-54cdaa71806d","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Smartfren","image":null},{"id":"fba538b1-f626-11f1-84e4-84d6a6bab351","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Telkomsel","image":null},{"id":"01a26a3b-22ce-720c-9c3b-d1dc9d29edb4","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"Tri","image":null},{"id":"01a26a3a-30c3-78ac-bd39-5f01a9d36dca","category_id":"01a2650b-cf45-7b95-8996-b2cd0dca81b3","name":"XL","image":null}]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(19): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('pulsa')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:52:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:52:12 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:53:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:53:45 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:54:46 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:54:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:54:55 --> 
+============================================================
+ERROR : MessageShowToUserPesanan tidak ditemukan. Periksa kode transaksi dan nomor tujuan.
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Order.php(31): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Order->ajxFind()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Order))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:55:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:55:06 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:55:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:55:15 --> 
+============================================================
+ERROR : MessageShowToUserPesanan tidak ditemukan. Periksa kode transaksi dan nomor tujuan.
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Order.php(31): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Order->ajxFind()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Order))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:55:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:55:22 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:55:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:55:25 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:56:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:56:05 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 12:56:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:56:08 --> 
+============================================================
+ERROR : MessageShowToUsercoba
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(38): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+CRITICAL - 2026-12-12 12:57:20 --> ParseError: syntax error, unexpected token "}"
+[Method: POST, Route: product-digital/list_nominal]
+in APPPATH\Controllers\Product.php on line 40.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\laragon\\www\\kasimurah\\app\\Controllers\\Product.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Product')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Product')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Product', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-12-12 12:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 12:59:27 --> 
+============================================================
+ERROR : MessageShowToUser[100000,200000,300000]
+FILE  : D:\laragon\www\kasimurah\app\Helpers\error_helper.php
+LINE  : 9
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(40): show_error('MessageShowToUs...')
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->ajxNominalList()
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
+DEBUG - 2026-12-12 14:17:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-12 14:17:52 --> 
+============================================================
+ERROR : Trying to access array offset on null
+FILE  : D:\laragon\www\kasimurah\app\Controllers\Product.php
+LINE  : 18
+USERID : 
+DETAIL : #0 D:\laragon\www\kasimurah\app\Controllers\Product.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'D:\\laragon\\www\\...', 18)
+#1 D:\laragon\www\kasimurah\system\CodeIgniter.php(933): App\Controllers\Product->index('bootstrap.min.c...')
+#2 D:\laragon\www\kasimurah\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#3 D:\laragon\www\kasimurah\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\kasimurah\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#5 D:\laragon\www\kasimurah\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#6 D:\laragon\www\kasimurah\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#7 {main}
+============================================================
